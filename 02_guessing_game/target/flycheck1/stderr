@@ -1,0 +1,13 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   0.032029000s  INFO prepare_target{force=false package_id=guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game) target="guessing_game"}: cargo::core::compiler::fingerprint: fingerprint dirty for guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game)/Check { test: false }/TargetInner { name: "guessing_game", doc: true, ..: with_path("D:\\13_Rust_Lang\\rust_practice\\02_guessing_game\\src\\main.rs", Edition2024) }
+   0.032089100s  INFO prepare_target{force=false package_id=guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game) target="guessing_game"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.032975100s  INFO prepare_target{force=false package_id=rand v0.8.5 target="rand"}: cargo::core::compiler::fingerprint: fingerprint dirty for rand v0.8.5/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rand", ["lib"], "C:\\Users\\Hp\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\rand-0.8.5\\src\\lib.rs", Edition2018) }
+   0.033010000s  INFO prepare_target{force=false package_id=rand v0.8.5 target="rand"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.035483000s  INFO prepare_target{force=false package_id=guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game) target="guessing_game"}: cargo::core::compiler::fingerprint: fingerprint dirty for guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game)/Check { test: true }/TargetInner { name: "guessing_game", doc: true, ..: with_path("D:\\13_Rust_Lang\\rust_practice\\02_guessing_game\\src\\main.rs", Edition2024) }
+   0.035530700s  INFO prepare_target{force=false package_id=guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game) target="guessing_game"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking rand v0.8.5
+    Checking guessing_game v0.1.0 (D:\13_Rust_Lang\rust_practice\02_guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.81s
