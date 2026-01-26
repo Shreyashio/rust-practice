@@ -1,9 +1,0 @@
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on shared package cache
-   0.044839600s  INFO prepare_target{force=false package_id=borrowing_reference v0.1.0 (D:\13_Rust_Lang\rust_practice\04_borrowing_reference) target="borrowing_reference"}: cargo::core::compiler::fingerprint: fingerprint dirty for borrowing_reference v0.1.0 (D:\13_Rust_Lang\rust_practice\04_borrowing_reference)/Check { test: false }/TargetInner { name: "borrowing_reference", doc: true, ..: with_path("D:\\13_Rust_Lang\\rust_practice\\04_borrowing_reference\\src\\main.rs", Edition2024) }
-   0.045063700s  INFO prepare_target{force=false package_id=borrowing_reference v0.1.0 (D:\13_Rust_Lang\rust_practice\04_borrowing_reference) target="borrowing_reference"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
-    Checking borrowing_reference v0.1.0 (D:\13_Rust_Lang\rust_practice\04_borrowing_reference)
-error: could not compile `borrowing_reference` (bin "borrowing_reference") due to 1 previous error

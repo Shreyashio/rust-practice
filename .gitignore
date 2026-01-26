@@ -1,0 +1,13 @@
+# Rust build output
+target/
+
+# Backup files Rust kabhi banata hai
+**/*.rs.bk
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
