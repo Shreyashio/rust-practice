@@ -51,16 +51,16 @@
 
 //  Functions with parameters:
 
-// fn main() {
-//     println!("Hello world!");
+fn main() {
+    println!("Hello world!");
 
-//     let result = sum(2, 6);
-//     println!("{}", result)
-// }
-// // You need to specify that the paramaters that you are giving should be u32, i32 or etc.,
-// // and you have to tell what is going to be tha output it depends on the parameters,
-// // that it canbe naything like a u32, or a boolean value
-// fn sum(a:u32,  b:u32)-> u32 {
-//     return a+b;
-// }
+    let result = sum(2, 6);
+    println!("{}", result)
+}
+// You need to specify that the paramaters that you are giving should be u32, i32 or etc.,
+// and you have to tell what is going to be tha output it depends on the parameters,
+// that it canbe naything like a u32, or a boolean value
+fn sum(a:u32,  b:u32)-> u32 {
+    return a+b;
+}
 

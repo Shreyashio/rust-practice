@@ -21,17 +21,16 @@
 
 
 // Mutable and Immutable reference together:
-// fn main() {
-//     let mut str = String::from("Shreyash");
-//     let ref1 = &mut str ;   // Mutable reference 
-//     ref1.push_str(" Raut"); // So what basically happens is that the lifespan of this mutable
-//     println!("{}", ref1);   // reference ends here so you can use the immutbable ref 
+fn main() {
+    let mut str = String::from("Shreyash");
+    let ref1 = &mut str ;   // Mutable reference 
+    ref1.push_str(" Raut"); // So what basically happens is that the lifespan of this mutable
+    println!("{}", ref1);   // reference ends here so you can use the immutbable ref 
 
-//     let ref2 = &str; // Immutable reference 
-//     println!("{}", ref2);
+    let ref2 = &str; // Immutable reference 
+    println!("{}", ref2);
 
-//     // But I can't write it like this 
-//     // println!("{}, {}", ref2, ref1);
-//     // This will throw an error
-// }
-
+    // But I can't write it like this 
+    // println!("{}, {}", ref2, ref1);
+    // This will throw an error
+}
