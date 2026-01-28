@@ -17,5 +17,76 @@
 // }
 
 
-//  Using Shorthand
+//  Using  field init Shorthand : So Rust is smart that if the field name and variable name is same so we can write it as line 40, 41
 
+// struct Student {
+//     name : String,
+//     email: String,
+//     roll_no : u32, 
+//     present : bool,
+// }
+
+// fn student_details(name: String , email: String) -> Student {
+//     Student { 
+//         name, //  without shorthand: name: name, so field name and variable name is same
+//         email, //  without shorthand: email: email, so field name and variable name is same
+//         roll_no: 153,
+//         present : true,
+//      }
+// }
+
+// fn main() {
+//     let student1 = student_details(
+//         String::from("Shreyash Raut"),
+//         String::from("shreyash@gmail.com")
+//     );
+//     println!("Student 1 is having name {}, with email {}", student1.name, student1.email);
+// }
+
+
+// fn main() {
+//     let width1 = 30;
+//     let height1 = 50;
+
+//     println!("The area of the rectangle is {}", area(width1, height1));
+// }
+
+// fn area(width: u32, height:u32)->u32 {
+//     width*height
+// }
+
+//  Refactoring the following program with Tupels
+
+// fn main() {
+//     let rect1 = (30, 50);
+    
+//     println!("Area of the rectangle is {}", area(rect1));
+// }
+
+// fn area(dimensions: (u32, u32))->u32 {
+//     dimensions.0*dimensions.1 
+// }
+
+
+//  Again Refactoring with Structs
+
+struct Rectangle {
+    width: u32,
+    height: u32,
+}
+
+fn main() {
+    let rect1 = Rectangle {
+        width: 30,
+        height: 50,
+    };
+
+    println!(
+        "The area of the rectangle is {} square pixels.",
+        area(&rect1)
+    );
+}
+
+fn area(rectangle: &Rectangle) -> u32 {
+    rectangle.width * rectangle.height
+}
