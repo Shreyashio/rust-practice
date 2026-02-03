@@ -92,7 +92,7 @@
 // }
 
 
-
+//  Implementation On Structs
 
 struct Rect {
     width: f32,
