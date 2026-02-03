@@ -70,23 +70,52 @@
 
 //  Again Refactoring with Structs
 
-struct Rectangle {
-    width: u32,
-    height: u32,
+// struct Rectangle {
+//     width: u32,
+//     height: u32,
+// }
+
+// fn main() {
+//     let rect1 = Rectangle {
+//         width: 30,
+//         height: 50,
+//     };
+
+//     println!(
+//         "The area of the rectangle is {} square pixels.",
+//         area(&rect1)
+//     );
+// }
+
+// fn area(rectangle: &Rectangle) -> u32 {
+//     rectangle.width * rectangle.height
+// }
+
+
+
+
+struct Rect {
+    width: f32,
+    height: f32,
+}
+
+impl Rect{
+    fn area(&self)->f32 {
+        return self.width*self.height;
+    }
+
+    fn perimeter(&self)-> f32 {
+        return 2.0 * (self.width+self.height);
+    }
 }
 
 fn main() {
-    let rect1 = Rectangle {
-        width: 30,
-        height: 50,
+    let r= Rect{
+        width : 12.0,
+        height : 13.0,
     };
 
-    println!(
-        "The area of the rectangle is {} square pixels.",
-        area(&rect1)
-    );
-}
-
-fn area(rectangle: &Rectangle) -> u32 {
-    rectangle.width * rectangle.height
+    println!("{},{}", r.width, r.height);
+    println!("The Area of the rectangle is {}", r.area());
+    println!("The Perimeter of the rectangle is {}", r.perimeter());
 }
